@@ -1,16 +1,16 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-11-29T16:43:34Z UTC_
+_Generated 2026-11-29T22:58:57Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `475429809`
-- Block height: `453442125`
-- Epoch: `1100` (53.2% complete)
-- Avg TPS (recent samples): **1740.4**
-- Latest TPS sample: **1365.8**
-- Avg slot time: **213.6 ms**
+- Current slot: `475534996`
+- Block height: `453547279`
+- Epoch: `1100` (77.5% complete)
+- Avg TPS (recent samples): **1732.0**
+- Latest TPS sample: **2293.3**
+- Avg slot time: **213.7 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
@@ -32,19 +32,19 @@ _Generated 2026-11-29T16:43:34Z UTC_
 | 10 | `CvSb7wdQAF…` | 6,347,251 | 5 |
 
 ## Economic Indicators
-- SOL price: **$72.06** (24h +2.30%)
-- Market cap: **$42.69B**
-- 24h volume: **$1.79B**
-- Chain TVL: **$4.58B**
-- Stablecoin supply on Solana: **$12.60B**
+- SOL price: **$70.44** (24h -0.15%)
+- Market cap: **$41.73B**
+- 24h volume: **$2.10B**
+- Chain TVL: **$4.57B**
+- Stablecoin supply on Solana: **$12.55B**
 - 24h DEX volume: **$806.62M**
 - 24h protocol fees: **$5.48M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **3,583,298**
-- Tokenized RWA volume on Solana: **$732.36M** across 13 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $346.56M
-  - OnRe: $292.69M
+- Tokenized RWA volume on Solana: **$732.96M** across 13 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $347.34M
+  - OnRe: $292.52M
   - Theo Network thBill: $45.77M
   - KAIO: $34.66M
   - Mansory: $5.32M
