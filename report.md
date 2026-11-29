@@ -1,16 +1,16 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-11-29T07:49:38Z UTC_
+_Generated 2026-11-29T16:43:34Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `475279746`
-- Block height: `453292098`
-- Epoch: `1100` (18.5% complete)
-- Avg TPS (recent samples): **1088.1**
-- Latest TPS sample: **1238.4**
-- Avg slot time: **212.7 ms**
+- Current slot: `475429809`
+- Block height: `453442125`
+- Epoch: `1100` (53.2% complete)
+- Avg TPS (recent samples): **1740.4**
+- Latest TPS sample: **1365.8**
+- Avg slot time: **213.6 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
@@ -32,22 +32,22 @@ _Generated 2026-11-29T07:49:38Z UTC_
 | 10 | `CvSb7wdQAF…` | 6,347,251 | 5 |
 
 ## Economic Indicators
-- SOL price: **$70.83** (24h -0.46%)
-- Market cap: **$41.97B**
-- 24h volume: **$1.32B**
-- Chain TVL: **$4.55B**
-- Stablecoin supply on Solana: **$12.82B**
-- 24h DEX volume: **$1.01B**
-- 24h protocol fees: **$5.52M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$72.06** (24h +2.30%)
+- Market cap: **$42.69B**
+- 24h volume: **$1.79B**
+- Chain TVL: **$4.58B**
+- Stablecoin supply on Solana: **$12.60B**
+- 24h DEX volume: **$806.62M**
+- 24h protocol fees: **$5.48M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **3,583,298**
-- Tokenized RWA volume on Solana: **$732.16M** across 13 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $346.45M
-  - OnRe: $292.60M
-  - Theo Network thBill: $45.76M
+- Tokenized RWA volume on Solana: **$732.36M** across 13 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $346.56M
+  - OnRe: $292.69M
+  - Theo Network thBill: $45.77M
   - KAIO: $34.66M
-  - Mansory: $5.33M
+  - Mansory: $5.32M
 
 ## Ecosystem & Community
 _No TWITTER_BEARER_TOKEN configured — add one (X API v2) to pull live posts. In the meantime, check these accounts manually:_
