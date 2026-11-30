@@ -1,12 +1,5 @@
 [
   {
-    "tps_avg_recent": 2067.3,
-    "avg_slot_time_ms": 214.5,
-    "delinquent_stake_pct": 0.092,
-    "tvl_latest_usd": 4713231649,
-    "price_usd": 71.91
-  },
-  {
     "tps_avg_recent": 1967.9,
     "avg_slot_time_ms": 216.6,
     "delinquent_stake_pct": 0.327,
@@ -348,5 +341,12 @@
     "delinquent_stake_pct": 0.032,
     "tvl_latest_usd": 4602457452,
     "price_usd": 71.98
+  },
+  {
+    "tps_avg_recent": 1884.1,
+    "avg_slot_time_ms": 212.3,
+    "delinquent_stake_pct": 0.104,
+    "tvl_latest_usd": 4566737469,
+    "price_usd": 70.74
   }
 ]
