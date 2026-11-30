@@ -1,16 +1,16 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-11-29T22:58:57Z UTC_
+_Generated 2026-11-30T04:05:16Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `475534996`
-- Block height: `453547279`
-- Epoch: `1100` (77.5% complete)
-- Avg TPS (recent samples): **1732.0**
-- Latest TPS sample: **2293.3**
-- Avg slot time: **213.7 ms**
+- Current slot: `475620962`
+- Block height: `453633225`
+- Epoch: `1100` (97.4% complete)
+- Avg TPS (recent samples): **1524.2**
+- Latest TPS sample: **1659.0**
+- Avg slot time: **213.4 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
@@ -32,22 +32,22 @@ _Generated 2026-11-29T22:58:57Z UTC_
 | 10 | `CvSb7wdQAF…` | 6,347,251 | 5 |
 
 ## Economic Indicators
-- SOL price: **$70.44** (24h -0.15%)
-- Market cap: **$41.73B**
-- 24h volume: **$2.10B**
-- Chain TVL: **$4.57B**
-- Stablecoin supply on Solana: **$12.55B**
-- 24h DEX volume: **$806.62M**
-- 24h protocol fees: **$5.48M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$71.98** (24h +2.40%)
+- Market cap: **$42.64B**
+- 24h volume: **$2.35B**
+- Chain TVL: **$4.60B**
+- Stablecoin supply on Solana: **$12.51B**
+- 24h DEX volume: **$862.41M**
+- 24h protocol fees: **$5.45M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
-- Daily active addresses (Glassnode): **3,583,298**
-- Tokenized RWA volume on Solana: **$732.96M** across 13 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $347.34M
-  - OnRe: $292.52M
-  - Theo Network thBill: $45.77M
+- Daily active addresses (Glassnode): **3,632,065**
+- Tokenized RWA volume on Solana: **$733.15M** across 13 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $347.38M
+  - OnRe: $292.62M
+  - Theo Network thBill: $45.76M
   - KAIO: $34.66M
-  - Mansory: $5.32M
+  - Mansory: $5.34M
 
 ## Ecosystem & Community
 _No TWITTER_BEARER_TOKEN configured — add one (X API v2) to pull live posts. In the meantime, check these accounts manually:_
