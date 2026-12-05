@@ -1,16 +1,16 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-05T03:20:55Z UTC_
+_Generated 2026-12-05T12:25:07Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `477623441`
-- Block height: `455633710`
-- Epoch: `1105` (61.0% complete)
-- Avg TPS (recent samples): **2641.0**
-- Latest TPS sample: **2558.5**
-- Avg slot time: **214.1 ms**
+- Current slot: `477776150`
+- Block height: `455786309`
+- Epoch: `1105` (96.3% complete)
+- Avg TPS (recent samples): **1789.3**
+- Latest TPS sample: **2348.3**
+- Avg slot time: **212.8 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
@@ -32,20 +32,20 @@ _Generated 2026-12-05T03:20:55Z UTC_
 | 10 | `CvSb7wdQAF…` | 6,473,754 | 5 |
 
 ## Economic Indicators
-- SOL price: **$56.55** (24h -17.27%)
-- Market cap: **$33.48B**
-- 24h volume: **$9.45B**
-- Chain TVL: **$3.96B**
-- Stablecoin supply on Solana: **$12.03B**
-- 24h DEX volume: **$2.38B**
-- 24h protocol fees: **$8.71M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$55.58** (24h -16.96%)
+- Market cap: **$33.06B**
+- 24h volume: **$10.31B**
+- Chain TVL: **$4.00B**
+- Stablecoin supply on Solana: **$11.92B**
+- 24h DEX volume: **$2.37B**
+- 24h protocol fees: **$8.61M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **4,222,140**
-- Tokenized RWA volume on Solana: **$409.27M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $362.89M
+- Tokenized RWA volume on Solana: **$409.32M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $362.96M
   - KAIO: $34.24M
-  - Mansory: $4.88M
+  - Mansory: $4.87M
   - International Stable Currency: $2.40M
   - Byzanlink RWA Markets: $2.17M
 
