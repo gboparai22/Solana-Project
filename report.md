@@ -1,16 +1,16 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-05T20:47:05Z UTC_
+_Generated 2026-12-06T02:03:19Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `477917001`
-- Block height: `455926848`
-- Epoch: `1106` (28.9% complete)
-- Avg TPS (recent samples): **1887.3**
-- Latest TPS sample: **1486.6**
-- Avg slot time: **214.0 ms**
+- Current slot: `478005910`
+- Block height: `456015294`
+- Epoch: `1106` (49.5% complete)
+- Avg TPS (recent samples): **1516.0**
+- Latest TPS sample: **1829.0**
+- Avg slot time: **212.8 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
@@ -32,21 +32,21 @@ _Generated 2026-12-05T20:47:05Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,367,830 | 5 |
 
 ## Economic Indicators
-- SOL price: **$56.19** (24h -8.36%)
-- Market cap: **$33.35B**
-- 24h volume: **$9.86B**
-- Chain TVL: **$3.91B**
-- Stablecoin supply on Solana: **$11.86B**
-- 24h DEX volume: **$2.36B**
-- 24h protocol fees: **$8.63M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$58.84** (24h +6.99%)
+- Market cap: **$34.89B**
+- 24h volume: **$7.23B**
+- Chain TVL: **$3.96B**
+- Stablecoin supply on Solana: **$11.77B**
+- 24h DEX volume: **$2.26B**
+- 24h protocol fees: **$7.07M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
-- Daily active addresses (Glassnode): **4,222,140**
-- Tokenized RWA volume on Solana: **$401.82M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $355.45M
+- Daily active addresses (Glassnode): **4,006,409**
+- Tokenized RWA volume on Solana: **$398.81M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $352.42M
   - KAIO: $34.24M
   - Mansory: $4.86M
-  - International Stable Currency: $2.38M
+  - International Stable Currency: $2.41M
   - Byzanlink RWA Markets: $2.17M
 
 ## Ecosystem & Community
