@@ -1,21 +1,21 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-06T19:02:18Z UTC_
+_Generated 2026-12-07T01:23:14Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `478292302`
-- Block height: `456301424`
-- Epoch: `1107` (15.8% complete)
-- Avg TPS (recent samples): **1730.2**
-- Latest TPS sample: **1927.6**
+- Current slot: `478399497`
+- Block height: `456408538`
+- Epoch: `1107` (40.6% complete)
+- Avg TPS (recent samples): **2408.0**
+- Latest TPS sample: **2053.2**
 - Avg slot time: **213.0 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
-- Active validators: **640**
-- Delinquent validators: **34**
+- Active validators: **639**
+- Delinquent validators: **35**
 - Delinquent stake: **0.049%**
 
 | Rank | Vote Pubkey | Stake (SOL) | Commission % |
@@ -32,21 +32,21 @@ _Generated 2026-12-06T19:02:18Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,389,601 | 5 |
 
 ## Economic Indicators
-- SOL price: **$61.64** (24h +10.16%)
-- Market cap: **$36.56B**
-- 24h volume: **$4.72B**
-- Chain TVL: **$4.17B**
-- Stablecoin supply on Solana: **$11.82B**
-- 24h DEX volume: **$2.23B**
-- 24h protocol fees: **$6.81M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$60.81** (24h +4.74%)
+- Market cap: **$36.11B**
+- 24h volume: **$4.44B**
+- Chain TVL: **$4.14B**
+- Stablecoin supply on Solana: **$11.97B**
+- 24h DEX volume: **$1.76B**
+- 24h protocol fees: **$6.72M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
-- Daily active addresses (Glassnode): **4,006,409**
-- Tokenized RWA volume on Solana: **$398.71M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $352.09M
+- Daily active addresses (Glassnode): **3,805,756**
+- Tokenized RWA volume on Solana: **$399.29M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $352.66M
   - KAIO: $34.24M
-  - Mansory: $5.11M
-  - International Stable Currency: $2.40M
+  - Mansory: $5.10M
+  - International Stable Currency: $2.41M
   - Byzanlink RWA Markets: $2.17M
 
 ## Ecosystem & Community
