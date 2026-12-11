@@ -1,21 +1,21 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-11T04:08:47Z UTC_
+_Generated 2026-12-11T21:12:54Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `480062605`
-- Block height: `458070362`
-- Epoch: `1111` (25.6% complete)
-- Avg TPS (recent samples): **1574.7**
-- Latest TPS sample: **1575.1**
-- Avg slot time: **214.6 ms**
+- Current slot: `480348873`
+- Block height: `458356365`
+- Epoch: `1111` (91.9% complete)
+- Avg TPS (recent samples): **2511.4**
+- Latest TPS sample: **2423.4**
+- Avg slot time: **214.5 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
-- Active validators: **637**
-- Delinquent validators: **41**
+- Active validators: **636**
+- Delinquent validators: **42**
 - Delinquent stake: **0.02%**
 
 | Rank | Vote Pubkey | Stake (SOL) | Commission % |
@@ -32,20 +32,20 @@ _Generated 2026-12-11T04:08:47Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,449,307 | 5 |
 
 ## Economic Indicators
-- SOL price: **$57.92** (24h -4.73%)
-- Market cap: **$34.43B**
-- 24h volume: **$2.51B**
-- Chain TVL: **$4.03B**
-- Stablecoin supply on Solana: **$12.83B**
-- 24h DEX volume: **$1.16B**
-- 24h protocol fees: **$5.88M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$56.38** (24h -4.12%)
+- Market cap: **$33.51B**
+- 24h volume: **$3.13B**
+- Chain TVL: **$3.97B**
+- Stablecoin supply on Solana: **$12.85B**
+- 24h DEX volume: **$1.11B**
+- 24h protocol fees: **$5.95M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **4,729,626**
-- Tokenized RWA volume on Solana: **$410.05M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $366.03M
+- Tokenized RWA volume on Solana: **$411.69M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $367.65M
   - KAIO: $32.69M
-  - Mansory: $5.12M
+  - Mansory: $5.09M
   - Byzanlink RWA Markets: $2.17M
   - Exceed Finance exUSDC: $1.90M
 
