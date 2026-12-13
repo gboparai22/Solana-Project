@@ -1,22 +1,22 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-13T03:06:05Z UTC_
+_Generated 2026-12-13T18:12:27Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `480850621`
-- Block height: `458857875`
-- Epoch: `1113` (8.0% complete)
-- Avg TPS (recent samples): **1346.4**
-- Latest TPS sample: **1250.2**
-- Avg slot time: **214.7 ms**
+- Current slot: `481103929`
+- Block height: `459111005`
+- Epoch: `1113` (66.7% complete)
+- Avg TPS (recent samples): **1689.1**
+- Latest TPS sample: **2089.6**
+- Avg slot time: **214.0 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
-- Active validators: **639**
-- Delinquent validators: **43**
-- Delinquent stake: **0.081%**
+- Active validators: **636**
+- Delinquent validators: **46**
+- Delinquent stake: **0.118%**
 
 | Rank | Vote Pubkey | Stake (SOL) | Commission % |
 |---|---|---|---|
@@ -32,22 +32,22 @@ _Generated 2026-12-13T03:06:05Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,470,768 | 5 |
 
 ## Economic Indicators
-- SOL price: **$57.74** (24h +0.37%)
-- Market cap: **$34.29B**
-- 24h volume: **$1.74B**
-- Chain TVL: **$4.00B**
-- Stablecoin supply on Solana: **$12.87B**
-- 24h DEX volume: **$888.90M**
-- 24h protocol fees: **$7.92M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$57.81** (24h +0.34%)
+- Market cap: **$34.37B**
+- 24h volume: **$1.55B**
+- Chain TVL: **$4.01B**
+- Stablecoin supply on Solana: **$12.89B**
+- 24h DEX volume: **$684.14M**
+- 24h protocol fees: **$7.80M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **4,212,838**
-- Tokenized RWA volume on Solana: **$416.16M** across 11 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $372.05M
+- Tokenized RWA volume on Solana: **$766.71M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $372.09M
+  - Ethena USDtb: $350.54M
   - KAIO: $32.69M
   - Mansory: $5.13M
   - Byzanlink RWA Markets: $2.17M
-  - Exceed Finance exUSDC: $1.90M
 
 ## Ecosystem & Community
 _No TWITTER_BEARER_TOKEN configured — add one (X API v2) to pull live posts. In the meantime, check these accounts manually:_
