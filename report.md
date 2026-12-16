@@ -1,23 +1,22 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-16T12:49:37Z UTC_
+_Generated 2026-12-16T21:31:01Z UTC_
 
-## ⚠️ Anomalies Detected
-- 🟡 **[WARNING]** Slot time (217.5ms) is 2.5 std-devs above its recent average.
+## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `482210867`
-- Block height: `460213334`
-- Epoch: `1116` (22.9% complete)
-- Avg TPS (recent samples): **1711.0**
-- Latest TPS sample: **1691.1**
-- Avg slot time: **217.5 ms**
+- Current slot: `482354482`
+- Block height: `460356765`
+- Epoch: `1116` (56.1% complete)
+- Avg TPS (recent samples): **2188.9**
+- Latest TPS sample: **1680.0**
+- Avg slot time: **215.2 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
 - Active validators: **635**
 - Delinquent validators: **47**
-- Delinquent stake: **0.073%**
+- Delinquent stake: **0.056%**
 
 | Rank | Vote Pubkey | Stake (SOL) | Commission % |
 |---|---|---|---|
@@ -33,21 +32,21 @@ _Generated 2026-12-16T12:49:37Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,470,953 | 5 |
 
 ## Economic Indicators
-- SOL price: **$55.35** (24h -1.84%)
-- Market cap: **$32.97B**
-- 24h volume: **$2.27B**
-- Chain TVL: **$3.86B**
-- Stablecoin supply on Solana: **$12.70B**
+- SOL price: **$54.02** (24h -3.14%)
+- Market cap: **$32.17B**
+- 24h volume: **$2.14B**
+- Chain TVL: **$3.78B**
+- Stablecoin supply on Solana: **$12.63B**
 - 24h DEX volume: **$1.07B**
 - 24h protocol fees: **$5.86M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **4,271,232**
-- Tokenized RWA volume on Solana: **$755.96M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $362.65M
-  - Ethena USDtb: $350.36M
+- Tokenized RWA volume on Solana: **$758.35M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $364.06M
+  - Ethena USDtb: $351.39M
   - KAIO: $32.69M
-  - Mansory: $5.06M
+  - Mansory: $5.02M
   - Exceed Finance exUSDC: $2.20M
 
 ## Ecosystem & Community
