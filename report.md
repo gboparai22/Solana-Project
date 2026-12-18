@@ -1,16 +1,16 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-18T16:26:56Z UTC_
+_Generated 2026-12-18T20:43:39Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `483069954`
-- Block height: `461071699`
-- Epoch: `1118` (21.7% complete)
-- Avg TPS (recent samples): **1970.3**
-- Latest TPS sample: **1780.9**
-- Avg slot time: **217.2 ms**
+- Current slot: `483140885`
+- Block height: `461142619`
+- Epoch: `1118` (38.2% complete)
+- Avg TPS (recent samples): **2010.6**
+- Latest TPS sample: **1990.3**
+- Avg slot time: **216.8 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
@@ -32,22 +32,22 @@ _Generated 2026-12-18T16:26:56Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,523,885 | 5 |
 
 ## Economic Indicators
-- SOL price: **$56.36** (24h -1.67%)
-- Market cap: **$33.58B**
-- 24h volume: **$2.54B**
-- Chain TVL: **$3.86B**
-- Stablecoin supply on Solana: **$12.81B**
+- SOL price: **$57.34** (24h -1.07%)
+- Market cap: **$34.17B**
+- 24h volume: **$2.84B**
+- Chain TVL: **$3.94B**
+- Stablecoin supply on Solana: **$12.39B**
 - 24h DEX volume: **$1.07B**
 - 24h protocol fees: **$6.13M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **4,259,821**
-- Tokenized RWA volume on Solana: **$767.74M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $373.61M
-  - Ethena USDtb: $351.17M
+- Tokenized RWA volume on Solana: **$773.54M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $379.01M
+  - Ethena USDtb: $351.26M
   - KAIO: $32.69M
-  - Mansory: $5.08M
-  - Exceed Finance exUSDC: $2.20M
+  - Mansory: $5.14M
+  - Exceed Finance exUSDC: $2.45M
 
 ## Ecosystem & Community
 _No TWITTER_BEARER_TOKEN configured — add one (X API v2) to pull live posts. In the meantime, check these accounts manually:_
