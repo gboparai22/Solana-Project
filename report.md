@@ -1,22 +1,22 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-20T15:02:24Z UTC_
+_Generated 2026-12-20T19:27:11Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `483844223`
-- Block height: `461845825`
-- Epoch: `1120` (1.0% complete)
-- Avg TPS (recent samples): **1552.7**
-- Latest TPS sample: **2010.7**
-- Avg slot time: **215.4 ms**
+- Current slot: `483917624`
+- Block height: `461919213`
+- Epoch: `1120` (18.0% complete)
+- Avg TPS (recent samples): **1713.3**
+- Latest TPS sample: **1657.8**
+- Avg slot time: **216.2 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
-- Active validators: **640**
-- Delinquent validators: **47**
-- Delinquent stake: **0.095%**
+- Active validators: **641**
+- Delinquent validators: **46**
+- Delinquent stake: **0.056%**
 
 | Rank | Vote Pubkey | Stake (SOL) | Commission % |
 |---|---|---|---|
@@ -32,19 +32,19 @@ _Generated 2026-12-20T15:02:24Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,553,987 | 5 |
 
 ## Economic Indicators
-- SOL price: **$59.9** (24h -0.82%)
-- Market cap: **$35.72B**
-- 24h volume: **$1.85B**
-- Chain TVL: **$4.09B**
-- Stablecoin supply on Solana: **$12.32B**
+- SOL price: **$60.33** (24h +0.80%)
+- Market cap: **$35.93B**
+- 24h volume: **$1.74B**
+- Chain TVL: **$4.06B**
+- Stablecoin supply on Solana: **$12.34B**
 - 24h DEX volume: **$855.19M**
 - 24h protocol fees: **$5.14M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **4,205,694**
-- Tokenized RWA volume on Solana: **$760.66M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $379.41M
-  - Ethena USDtb: $337.86M
+- Tokenized RWA volume on Solana: **$760.57M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $379.40M
+  - Ethena USDtb: $337.78M
   - KAIO: $32.69M
   - Mansory: $5.26M
   - Exceed Finance exUSDC: $2.45M
