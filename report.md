@@ -1,16 +1,16 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-22T20:57:23Z UTC_
+_Generated 2026-12-23T01:08:26Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `484740673`
-- Block height: `462741988`
-- Epoch: `1122` (8.5% complete)
-- Avg TPS (recent samples): **2657.8**
-- Latest TPS sample: **3071.4**
-- Avg slot time: **217.3 ms**
+- Current slot: `484810165`
+- Block height: `462811475`
+- Epoch: `1122` (24.6% complete)
+- Avg TPS (recent samples): **1542.4**
+- Latest TPS sample: **2024.2**
+- Avg slot time: **217.0 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
@@ -32,21 +32,21 @@ _Generated 2026-12-22T20:57:23Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,544,999 | 5 |
 
 ## Economic Indicators
-- SOL price: **$59.7** (24h +4.78%)
-- Market cap: **$35.61B**
-- 24h volume: **$2.48B**
-- Chain TVL: **$3.94B**
-- Stablecoin supply on Solana: **$12.42B**
-- 24h DEX volume: **$956.14M**
-- 24h protocol fees: **$5.64M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$59.22** (24h +2.76%)
+- Market cap: **$35.32B**
+- 24h volume: **$3.28B**
+- Chain TVL: **$4.09B**
+- Stablecoin supply on Solana: **$12.41B**
+- 24h DEX volume: **$1.21B**
+- 24h protocol fees: **$5.79M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
-- Daily active addresses (Glassnode): **5,060,236**
-- Tokenized RWA volume on Solana: **$760.91M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $380.49M
-  - Ethena USDtb: $337.15M
+- Daily active addresses (Glassnode): **5,673,362**
+- Tokenized RWA volume on Solana: **$762.63M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $382.14M
+  - Ethena USDtb: $337.10M
   - KAIO: $32.69M
-  - Mansory: $5.17M
+  - Mansory: $5.28M
   - Exceed Finance exUSDC: $2.46M
 
 ## Ecosystem & Community
