@@ -1,22 +1,22 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-24T01:40:00Z UTC_
+_Generated 2026-12-24T08:18:56Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `485218370`
-- Block height: `463219591`
-- Epoch: `1123` (19.1% complete)
-- Avg TPS (recent samples): **1781.2**
-- Latest TPS sample: **1301.3**
-- Avg slot time: **216.2 ms**
+- Current slot: `485329163`
+- Block height: `463330135`
+- Epoch: `1123` (44.7% complete)
+- Avg TPS (recent samples): **1376.2**
+- Latest TPS sample: **1462.2**
+- Avg slot time: **215.7 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
-- Active validators: **641**
-- Delinquent validators: **49**
-- Delinquent stake: **0.035%**
+- Active validators: **638**
+- Delinquent validators: **52**
+- Delinquent stake: **1.428%**
 
 | Rank | Vote Pubkey | Stake (SOL) | Commission % |
 |---|---|---|---|
@@ -32,21 +32,21 @@ _Generated 2026-12-24T01:40:00Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,576,669 | 5 |
 
 ## Economic Indicators
-- SOL price: **$59.08** (24h +0.30%)
-- Market cap: **$35.24B**
-- 24h volume: **$2.96B**
-- Chain TVL: **$4.01B**
-- Stablecoin supply on Solana: **$12.31B**
-- 24h DEX volume: **$1.38B**
-- 24h protocol fees: **$6.47M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$59.93** (24h +1.51%)
+- Market cap: **$35.77B**
+- 24h volume: **$2.65B**
+- Chain TVL: **$4.05B**
+- Stablecoin supply on Solana: **$12.33B**
+- 24h DEX volume: **$1.33B**
+- 24h protocol fees: **$6.35M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **5,970,896**
-- Tokenized RWA volume on Solana: **$786.38M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $407.56M
-  - Ethena USDtb: $335.50M
+- Tokenized RWA volume on Solana: **$786.76M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $407.90M
+  - Ethena USDtb: $335.53M
   - KAIO: $32.69M
-  - Mansory: $5.21M
+  - Mansory: $5.22M
   - Exceed Finance exUSDC: $2.46M
 
 ## Ecosystem & Community
