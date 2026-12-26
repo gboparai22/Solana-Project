@@ -1,52 +1,52 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-25T21:25:35Z UTC_
+_Generated 2026-12-26T01:28:39Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `485946269`
-- Block height: `463946426`
-- Epoch: `1124` (87.6% complete)
-- Avg TPS (recent samples): **1896.0**
-- Latest TPS sample: **1952.2**
-- Avg slot time: **216.6 ms**
+- Current slot: `486013737`
+- Block height: `464013816`
+- Epoch: `1125` (3.2% complete)
+- Avg TPS (recent samples): **1600.9**
+- Latest TPS sample: **1844.0**
+- Avg slot time: **216.2 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
 - Active validators: **637**
-- Delinquent validators: **53**
-- Delinquent stake: **0.075%**
+- Delinquent validators: **54**
+- Delinquent stake: **0.068%**
 
 | Rank | Vote Pubkey | Stake (SOL) | Commission % |
 |---|---|---|---|
-| 1 | `CcaHc2L43Z…` | 17,203,129 | 7 |
-| 2 | `he1iusunGw…` | 16,288,387 | 0 |
-| 3 | `3N7s9zXMZ4…` | 11,112,926 | 0 |
-| 4 | `51JBzSTU5r…` | 10,463,897 | 10 |
-| 5 | `8GbwASqdpw…` | 9,881,856 | 0 |
-| 6 | `26pV97Ce83…` | 9,248,954 | 7 |
-| 7 | `CatzoSMUkT…` | 8,931,338 | 5 |
-| 8 | `9QU2QSxhb2…` | 8,139,604 | 7 |
-| 9 | `DumiCKHVqo…` | 6,950,743 | 0 |
-| 10 | `DdCNGDpP7q…` | 6,587,477 | 5 |
+| 1 | `CcaHc2L43Z…` | 17,201,335 | 7 |
+| 2 | `he1iusunGw…` | 16,294,941 | 0 |
+| 3 | `3N7s9zXMZ4…` | 11,146,122 | 0 |
+| 4 | `51JBzSTU5r…` | 10,434,028 | 10 |
+| 5 | `8GbwASqdpw…` | 9,883,305 | 0 |
+| 6 | `26pV97Ce83…` | 9,060,603 | 7 |
+| 7 | `CatzoSMUkT…` | 8,942,295 | 5 |
+| 8 | `9QU2QSxhb2…` | 8,147,841 | 7 |
+| 9 | `DumiCKHVqo…` | 6,949,443 | 0 |
+| 10 | `DdCNGDpP7q…` | 6,595,915 | 5 |
 
 ## Economic Indicators
-- SOL price: **$60.94** (24h +1.33%)
-- Market cap: **$36.36B**
-- 24h volume: **$2.03B**
-- Chain TVL: **$4.09B**
-- Stablecoin supply on Solana: **$12.26B**
-- 24h DEX volume: **$1.42B**
-- 24h protocol fees: **$5.68M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$61.42** (24h +0.15%)
+- Market cap: **$36.63B**
+- 24h volume: **$1.87B**
+- Chain TVL: **$4.11B**
+- Stablecoin supply on Solana: **$12.29B**
+- 24h DEX volume: **$1.33B**
+- 24h protocol fees: **$4.87M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
-- Daily active addresses (Glassnode): **6,403,568**
-- Tokenized RWA volume on Solana: **$806.50M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $427.01M
-  - Ethena USDtb: $336.09M
+- Daily active addresses (Glassnode): **4,874,696**
+- Tokenized RWA volume on Solana: **$806.41M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $426.99M
+  - Ethena USDtb: $336.01M
   - KAIO: $32.69M
-  - Mansory: $5.29M
+  - Mansory: $5.30M
   - Exceed Finance exUSDC: $2.46M
 
 ## Ecosystem & Community
