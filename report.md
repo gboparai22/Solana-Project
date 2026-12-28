@@ -1,22 +1,22 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-27T20:54:23Z UTC_
+_Generated 2026-12-28T00:35:18Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `486737235`
-- Block height: `464736453`
-- Epoch: `1126` (70.7% complete)
-- Avg TPS (recent samples): **2306.7**
-- Latest TPS sample: **1949.8**
-- Avg slot time: **215.8 ms**
+- Current slot: `486798532`
+- Block height: `464797730`
+- Epoch: `1126` (84.8% complete)
+- Avg TPS (recent samples): **1799.4**
+- Latest TPS sample: **1851.1**
+- Avg slot time: **216.1 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
-- Active validators: **637**
-- Delinquent validators: **54**
-- Delinquent stake: **0.068%**
+- Active validators: **638**
+- Delinquent validators: **53**
+- Delinquent stake: **0.057%**
 
 | Rank | Vote Pubkey | Stake (SOL) | Commission % |
 |---|---|---|---|
@@ -32,22 +32,16 @@ _Generated 2026-12-27T20:54:23Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,600,848 | 5 |
 
 ## Economic Indicators
-- SOL price: **$60.55** (24h +0.51%)
-- Market cap: **$36.15B**
-- 24h volume: **$1.14B**
-- Chain TVL: **$4.10B**
-- Stablecoin supply on Solana: **$12.21B**
-- 24h DEX volume: **$908.11M**
-- 24h protocol fees: **$5.33M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$59.61** (24h -0.61%)
+- Market cap: **$35.57B**
+- 24h volume: **$1.32B**
+- Chain TVL: **n/a**
+- Stablecoin supply on Solana: **$12.24B**
+- 24h DEX volume: **$860.12M**
+- 24h protocol fees: **$5.35M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
-- Daily active addresses (Glassnode): **4,400,856**
-- Tokenized RWA volume on Solana: **$806.80M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $427.37M
-  - Ethena USDtb: $336.07M
-  - KAIO: $32.69M
-  - Mansory: $5.26M
-  - Exceed Finance exUSDC: $2.46M
+- Daily active addresses (Glassnode): **4,292,721**
 
 ## Ecosystem & Community
 _No TWITTER_BEARER_TOKEN configured — add one (X API v2) to pull live posts. In the meantime, check these accounts manually:_
