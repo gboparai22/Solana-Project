@@ -1,16 +1,16 @@
 # SolPulse — Solana Ecosystem Report
-_Generated 2026-12-29T09:51:43Z UTC_
+_Generated 2026-12-29T17:42:49Z UTC_
 
 ## ✅ No anomalies detected this cycle
 
 ## Network Performance
 - Health: `ok`
-- Current slot: `487351747`
-- Block height: `465350789`
-- Epoch: `1128` (12.9% complete)
-- Avg TPS (recent samples): **1482.2**
-- Latest TPS sample: **1625.3**
-- Avg slot time: **217.0 ms**
+- Current slot: `487482100`
+- Block height: `465481114`
+- Epoch: `1128` (43.1% complete)
+- Avg TPS (recent samples): **3300.8**
+- Latest TPS sample: **3548.1**
+- Avg slot time: **216.5 ms**
 - Base fee: **5000 lamports/signature** + median priority fee: **0.0 micro-lamports/CU** _(not collapsed into one SOL figure — see README)_
 
 ## Validator Status
@@ -32,22 +32,22 @@ _Generated 2026-12-29T09:51:43Z UTC_
 | 10 | `DdCNGDpP7q…` | 6,605,505 | 5 |
 
 ## Economic Indicators
-- SOL price: **$59.82** (24h +1.80%)
-- Market cap: **$35.70B**
-- 24h volume: **$1.33B**
-- Chain TVL: **$4.07B**
-- Stablecoin supply on Solana: **$12.28B**
-- 24h DEX volume: **$1.09B**
-- 24h protocol fees: **$5.83M** _(REV proxy — fees only, not fees + priority fees + issuance)_
+- SOL price: **$59.51** (24h +0.81%)
+- Market cap: **$35.51B**
+- 24h volume: **$1.35B**
+- Chain TVL: **$4.05B**
+- Stablecoin supply on Solana: **$12.49B**
+- 24h DEX volume: **$1.21B**
+- 24h protocol fees: **$6.01M** _(REV proxy — fees only, not fees + priority fees + issuance)_
 
 ## Ecosystem Growth
 - Daily active addresses (Glassnode): **6,488,262**
-- Tokenized RWA volume on Solana: **$807.17M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
-  - Huma: $428.18M
-  - Ethena USDtb: $335.87M
+- Tokenized RWA volume on Solana: **$807.80M** across 12 protocol(s) _(DeFiLlama's broader RWA category — not verified equities-only)_
+  - Huma: $428.26M
+  - Ethena USDtb: $335.93M
   - KAIO: $32.69M
-  - Mansory: $5.20M
-  - Exceed Finance exUSDC: $2.46M
+  - Mansory: $5.21M
+  - Exceed Finance exUSDC: $2.94M
 
 ## Ecosystem & Community
 _No TWITTER_BEARER_TOKEN configured — add one (X API v2) to pull live posts. In the meantime, check these accounts manually:_
